@@ -6,6 +6,10 @@ One of the biggest problems with Coub is the lack of an up-to-date API documenta
 
 ***
 
+## Question of the day
+
+What is the difference between **api/v2/timeline/explore/COMMUNITY** and **api/v2/timeline/community/COMMUNITY**?
+
 ## Stories
 
 Completely missing from the official API documentation.
