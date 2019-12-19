@@ -33,6 +33,10 @@ Featured list accepts up to 30 channels per page (which is also the default).
 
 Timeline exploring covers coub.com/random and coub.com/community/featured (default sort is recent; also accepts top_of_the_month and undervalued) and coub.com/community/coub_of_the_day (default sort is recent; also accepts top and views_count).
 
+## Coub Picks
+
+Just an official channel that reposts popular coubs.
+
 ## Misc.
 
 #### Undocumented endpoints
@@ -49,3 +53,4 @@ Timeline exploring covers coub.com/random and coub.com/community/featured (defau
 A few less important endpoints
 
 * /api/v2/weekly_digests/*number*/coubs (number being the number of the week; seems like they started counting at some point and just increase the count)
+* /api/v2/best (show all available years and the endpoints for their tabs)
