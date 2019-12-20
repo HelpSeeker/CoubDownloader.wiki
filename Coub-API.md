@@ -136,24 +136,6 @@ Timeline exploring covers coub.com/random and coub.com/community/featured (defau
 
 Just an official channel that reposts popular coubs.
 
-### Start page
-
-```
-/api/v2/timeline/subscriptions/monthly (monthly can be replaced with daily, weekly, quarter or half)
-/api/v2/timeline/subscriptions/rising
-/api/v2/timeline/subscriptions/fresh
-```
-
-### Communities
-
-```
-/api/v2/timeline/community/<community>/monthly (monthly can be replaced with daily, weekly, quarter or half)
-/api/v2/timeline/community/<community>/rising
-/api/v2/timeline/community/<community>/fresh
-/api/v2/timeline/community/<community>/fresh?order_by=likes_count
-/api/v2/timeline/community/<community>/fresh?order_by=views_count
-```
-
 ### Misc.
 
 ```
