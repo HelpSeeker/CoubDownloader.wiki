@@ -76,11 +76,11 @@ https://coub.com/community/<community>/random -> /api/v2/timeline/random/<commun
 
 # A community's hot section also allows to select a timescale via dropdown menu
 
-"Daily"      -> /api/v2/timeline/subscriptions/daily
-"Weekly"     -> /api/v2/timeline/subscriptions/weekly
-"Monthly"    -> /api/v2/timeline/subscriptions/monthly (default)
-"Quarterly"  -> /api/v2/timeline/subscriptions/quarter
-"Six months" -> /api/v2/timeline/subscriptions/half
+"Daily"      -> /api/v2/timeline/community/<community>/daily
+"Weekly"     -> /api/v2/timeline/community/<community>/weekly
+"Monthly"    -> /api/v2/timeline/community/<community>/monthly (default)
+"Quarterly"  -> /api/v2/timeline/community/<community>/quarter
+"Six months" -> /api/v2/timeline/community/<community>/half
 
 
 # Featured
