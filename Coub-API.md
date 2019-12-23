@@ -29,10 +29,10 @@ https://coub.com/<channel>/stories -> /api/v2/timeline/channel/<channel>?type=st
 
 # Tags
 
-https://coub.com/tags/<tag>           -> /api/v2/timeline/tag/<tag>?order_by=newest_popular
-https://coub.com/tags/spiderman/likes -> /api/v2/timeline/tag/<tag>?order_by=likes_count
-https://coub.com/tags/spiderman/views -> /api/v2/timeline/tag/<tag>?order_by=views_count
-https://coub.com/tags/spiderman/fresh -> /api/v2/timeline/tag/<tag>?order_by=newest
+https://coub.com/tags/<tag>       -> /api/v2/timeline/tag/<tag>?order_by=newest_popular
+https://coub.com/tags/<tag>/likes -> /api/v2/timeline/tag/<tag>?order_by=likes_count
+https://coub.com/tags/<tag>/views -> /api/v2/timeline/tag/<tag>?order_by=views_count
+https://coub.com/tags/<tag>/fresh -> /api/v2/timeline/tag/<tag>?order_by=newest
 
 
 # Searches
