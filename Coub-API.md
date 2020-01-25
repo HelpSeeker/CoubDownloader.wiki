@@ -64,6 +64,11 @@ https://coub.com/fresh  -> /api/v2/timeline/subscriptions/fresh
 https://coub.com/random -> /api/v2/timeline/explore/random
 https://coub.com/random/top -> /api/v2/timeline/explore/random?order_by=top
 
+# The random category also allows additional sorting via tabs
+
+"Popular" -> /api/v2/timeline/explore/random (default; no order_by)
+"Top"     -> /api/v2/timeline/explore/random?order_by=top
+
 
 # Communities
 
