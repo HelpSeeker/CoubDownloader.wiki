@@ -61,7 +61,7 @@ https://coub.com/fresh  -> /api/v2/timeline/subscriptions/fresh
 
 # Random
 
-https://coub.com/random -> /api/v2/timeline/explore/random
+https://coub.com/random     -> /api/v2/timeline/explore/random
 https://coub.com/random/top -> /api/v2/timeline/explore/random?order_by=top
 
 # The random category also allows additional sorting via tabs
