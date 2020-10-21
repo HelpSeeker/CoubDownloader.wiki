@@ -1,6 +1,18 @@
-This page is supposed to give a brief overview of how far CoubDownloader has come since its birth as a small Bash script. Eventually I will also list planned features for the future.
+This page is supposed to give a brief overview of how far CoubDownloader has come since its birth as a small Bash script.
 
 These lists are not a complete changelog and only outline the most important changes from a user's perspective.
+
+## What's next?
+
+The next version is supposed to be a major release, but there's still lots of work to be done.
+
+- [ ] port GUI to GTK
+- [ ] (Linux) use Flatpak for distribution
+- [ ] save input sources for repeated usage
+- [ ] add settings profiles
+- [ ] progress bar
+- [ ] proper manual
+- [ ] allow to repeatedly scrape input sources in a given interval
 
 ## Changes since Coub's database upgrade (watermark & co)
 
