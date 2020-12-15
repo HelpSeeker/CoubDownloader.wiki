@@ -6,6 +6,18 @@ One of the biggest problems with Coub is the lack of an up-to-date API documenta
 
 ***
 
+## Audio
+
+In the past Coub provided up to 3 audio versions:
+
+* MP3@160Kbps (VBR)
+* AAC@128Kbps (CBR)
+* MP3@128Kbps (CBR)
+
+I don't know when they changed it or why, but the standalone AAC streams are gone. Normally they were listed under the mobile file versions, but now only the MP3@128Kbps stream shows up. A weird move, since they still use AAC audio for their share version, but after all it's Coub we're talking about. I've given up on trying to understand their moves.
+
+Anyway, that means that a lot of AAC related code can be removed going forward.
+
 ## Cheatsheet
 
 This list is supposed to give a quick overview over all the API calls you can encounter on Coub's own website.
